@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Christmas Wishes</title>
+    </head>
+    <style>
+    body {
+        background-color: lightblue;
+        text-align: center;
+        font-family: Arial;
+    }
+    body {
+        background: linear-gradient(to right, #064e3b, #14532d);
+        text-align: center;
+        font-family: Arial;
+        color: white;
+        padding: 50px;
+    }
+    h1 {
+        color: white;
+        font-size: 40px;
+        text-shadow: 2px 2px 5px gold;
+    }
+
+    p {
+        color: red;
+        font-size: 25px;
+    }
+    /* Add here */
+    .tree {
+        font-size: 100px;
+        margin: 20px;
+    }
+
+    /* Snow animation code here */
+    .snow {
+    color: white;
+    font-size: 25px;
+    position: fixed;
+    top: 0;
+    animation: fall 5s linear infinite;
+}
+@keyframes fall{
+    from{
+        transform: translateY(-10vh);
+    }
+    to{
+        transform: translateY(100vh);
+    }
+}
+/* 👇 CARD CODE HERE 👇 */
+
+    .card {
+        background-color: white;
+        color: darkgreen;
+        width: 300px;
+        margin: 30px auto;
+        padding: 25px;
+        border-radius: 20px;
+        box-shadow: 0 4px 15px gray;
+    
+    border: 2px solid gold;
+    transition: 0.5s
+     }
+     .card :hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 25px gold;
+     }
+@keyframes fall {
+    from {
+        top: -20px;
+    }
+    to {
+        top: 100%;
+    }
+}
+    h1:hover {
+        color: blue;
+    }
+    button {
+    background-color: green;
+    color: white;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+}
+
+
+</style>
+    <body>
+        <!-- Snowflakes -->
+        <div class="snow">❄️</div>
+        <div class="snow">❄️</div>
+        <div class="snow">❄️</div>
+        <div class="snow">❄️</div>
+        <div class="snow">❄️</div>
+        <h1>Merry Christmas! 🎄</h1>
+        <div class="tree"></div>
+        <p>Wishing you a Merry Christmas !</p>
+      <!-- ADD CARD HTML HERE -->
+        <div class="card">
+        <h2>Special Christmas Wishes ❤️</h2>
+        <p>May your days be filled with love, laughter and beautiful memories. May all your dreams come true and may happiness follow you throughout the year. Keep smiling and spread love everywhere!❤️✨</p>
+        </div>
+        <button onclick="showMessage()">Click Me 🎄</button>
+        <p id="message"></p>
+        <script>
+function showMessage() {
+    document.getElementById("message").innerHTML = "Merry Christmas! 🎄❤️  Wishing you lots of happiness !";
+}
+</script>
+    </body>
+</html> 
